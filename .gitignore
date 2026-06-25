@@ -1,0 +1,12 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+
+# Office lock / temp files
+~$*
+
+# Large source course deck (not part of the landing page)
+Beyond Contact Napping Guide for the landing page .pptx
+
+# Build artifact
+guide-src.html
